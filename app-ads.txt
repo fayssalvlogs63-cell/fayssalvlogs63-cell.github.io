@@ -858,3 +858,10 @@ adingo.jp, 34964, RESELLER
 vungle.com, 6aff65d68a4ab1588b4becb9, DIRECT, c107d686becd2d77
 pubnative.net, 1018439, RESELLER, d641df8625486a7b
 smaato.com, 1100060686, RESELLER, 07bcf65f187117b4
+qntv.io, 72910907, RESELLER
+pubx.ai, 135799867273079, RESELLER
+datacygnal.io, 15361540, RESELLER
+shinka.io, 1000065, RESELLER
+thegermanemedia.com, 1057, RESELLER
+triplelift.com, 14928, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
